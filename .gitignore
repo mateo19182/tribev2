@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime/model caches
+cache/
+
+# Prediction outputs
+*.preds.npy
+*.preds.json
