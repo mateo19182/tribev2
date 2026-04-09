@@ -7,8 +7,10 @@ import argparse
 import json
 import os
 from pathlib import Path
-
+import dotenv
 import numpy as np
+
+dotenv.load_dotenv()
 
 TEXT_SUFFIXES = {".txt"}
 AUDIO_SUFFIXES = {".wav", ".mp3", ".flac", ".ogg"}
